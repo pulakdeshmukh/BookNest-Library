@@ -1,0 +1,6 @@
+library_app
+library_app.exe
+*.o
+.vscode/
+.idea/
+.DS_Store

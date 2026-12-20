@@ -1,0 +1,50 @@
+LIBRARY MANAGEMENT SYSTEM — SAMPLE CONSOLE DEMONSTRATION
+
+====================================
+       LIBRARY MANAGEMENT SYSTEM
+====================================
+
+1. Add book
+2. List all books
+3. Search book
+4. Issue book
+5. Return book
+6. Save and exit
+Enter your choice: 2
+
+ID | Title | Author | Status
+-----------------------------------------------
+101 | The Alchemist | Paulo Coelho | Available
+102 | C++ Programming | E. Balagurusamy | Available
+103 | Wings of Fire | A. P. J. Abdul Kalam | Issued
+
+Enter your choice: 3
+Enter title or author to search: programming
+
+Matching books:
+102 | C++ Programming | E. Balagurusamy | Available
+
+Enter your choice: 4
+Enter book ID to issue: 102
+Book issued successfully.
+
+Enter your choice: 4
+Enter book ID to issue: 102
+Error: This book is already issued.
+
+Enter your choice: 5
+Enter book ID to return: 102
+Book returned successfully.
+
+Enter your choice: 5
+Enter book ID to return: 102
+Error: This book is not currently issued.
+
+Enter your choice: 4
+Enter book ID to issue: 999
+Error: Book ID not found.
+
+Enter your choice: 6
+Data saved. Thank you for using the system!
+
+NOTE: This is illustrative sample output. Actual spacing may vary slightly by terminal.
